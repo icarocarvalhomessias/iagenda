@@ -7,7 +7,7 @@
   "author": "Icaro Carvalho",
   "repository": { "type": "git", "url": "git+https://github.com/icarocarvalhomessias/iagenda.git" },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.12.0"
+    "@anthropic-ai/sdk": "^1.14.0"
   },
   "engines": {
     "node": ">=22.18"
